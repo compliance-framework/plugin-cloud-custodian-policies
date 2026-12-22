@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/compliance-framework/plugin-cloud-custodian-policies/compare/v0.2.4...v0.2.5) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#19](https://github.com/compliance-framework/plugin-cloud-custodian-policies/issues/19)) ([3cebf7e](https://github.com/compliance-framework/plugin-cloud-custodian-policies/commit/3cebf7ea080f6eda053acb02922787f8fe35fa45))
+
 ## [0.2.4](https://github.com/compliance-framework/plugin-cloud-custodian-policies/compare/v0.2.3...v0.2.4) (2026-12-02)
 
 
